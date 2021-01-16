@@ -106,11 +106,11 @@ La aplicación se desplegó por primera vez cuando todos los miembros del equipo
 # INDICADORES DE CALIDAD
 Los indicadores de calidad usados en el proyecto son los siguientes:
 * Para Travis, comprobaremos en cuál de los estados ha concluido la construcción del proyecto. Estos estados nos indica si se ha realizado de forma correcta o, si ha fallado, qué fallos tiene. Los estados son los siguientes: 
-* * Passed: Es el estado que adquiere el resultado del despliegue y lanzamiento de test cuando ha funcionado todo correctamente. Se representa con un tic verde en la rama en la cual se ha realizado el despliegue.
-Failed: Es el estado que adquiere el resultado del despliegue y lanzamiento de test cuando no ha funcionado correctamente. Se representa con una cruz roja en la rama en la cual se ha realizado el despliegue.
+ * **Passed**: Es el estado que adquiere el resultado del despliegue y lanzamiento de test cuando ha funcionado todo correctamente. Se representa con un tic verde en la rama en la cual se ha realizado el despliegue.
+ * **Failed**: Es el estado que adquiere el resultado del despliegue y lanzamiento de test cuando no ha funcionado correctamente. Se representa con una cruz roja en la rama en la cual se ha realizado el despliegue.
  
-Para Codacy, existe un umbral de calidad que se determina por los porcentajes de ciertos atributos. Estos porcentajes se han decidido teniendo en cuenta que el proyecto inicial tenía unos porcentajes similares. Los atributos son los siguientes: 
-Issues: Indica el porcentaje de problemas que se encuentran en el código. Para que se considere apto, este porcentaje debe ser menor al 55%.
-Duplicación: Indica el porcentaje de archivos complejos contenidos en el proyecto. Para que se considere apto, este porcentaje debe ser menor al 10%.
-Complejidad: Indica el porcentaje de código duplicado contenido en el proyecto. Para que se considere apto, este porcentaje debe ser menor al 5%.
-Cobertura de pruebas: Indica el porcentaje de cobertura de líneas de código que cubren las pruebas realizadas en el proyecto. Para que se considere apto, este porcentaje debe ser mayor al 80%.
+* Para Codacy, existe un umbral de calidad que se determina por los porcentajes de ciertos atributos. Estos porcentajes se han decidido teniendo en cuenta que el proyecto inicial tenía unos porcentajes similares. Los atributos son los siguientes: 
+ * **Issues**: Indica el porcentaje de problemas que se encuentran en el código. Para que se considere apto, este porcentaje debe ser menor al 55%.
+ * **Duplicación**: Indica el porcentaje de archivos complejos contenidos en el proyecto. Para que se considere apto, este porcentaje debe ser menor al 10%.
+ * **Complejidad**: Indica el porcentaje de código duplicado contenido en el proyecto. Para que se considere apto, este porcentaje debe ser menor al 5%.
+ * **Cobertura de pruebas**: Indica el porcentaje de cobertura de líneas de código que cubren las pruebas realizadas en el proyecto. Para que se considere apto, este porcentaje debe ser mayor al 80%.
