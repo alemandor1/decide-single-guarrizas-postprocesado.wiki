@@ -1,9 +1,9 @@
 La construcción e integración continua tiene el objetivo principal de comprobar el funcionamiento de nuestro aplicación desarrollada mediante la simulación en el entorno de Travis. Para la integración continua, usamos herramientas vistas en las prácticas de la asignaturas. Las herramientas usadas son las siguientes:
 
-GitHub: principalmente para control de versiones de proyectos. La documentación de la herramienta se encuentra en el siguiente enlace: https://docs.github.com/en/free-pro-team@latest/github 
-Travis: herramienta de integración continua para comprobar el funcionamiento de la aplicación. La documentación de la herramienta se encuentra en el siguiente enlace: https://docs.travis-ci.com/ 
-Heroku: herramienta de despliegue de aplicaciones PaaS gratuita. La documentación de la herramienta se encuentra en el siguiente enlace: https://devcenter.heroku.com/ 
-Codacy: de gran utilidad para el índice de calidad del código, cobertura de pruebas en el código, etc. La documentación de la herramienta se encuentra en el siguiente enlace: https://docs.codacy.com/ 
+* **GitHub**: principalmente para control de versiones de proyectos. La documentación de la herramienta se encuentra en el siguiente enlace: [https://docs.github.com/en/free-pro-team@latest/github](https://docs.github.com/en/free-pro-team@latest/github) 
+* **Travis**: herramienta de integración continua para comprobar el funcionamiento de la aplicación. La documentación de la herramienta se encuentra en el siguiente enlace: https://docs.travis-ci.com/ 
+* **Heroku**: herramienta de despliegue de aplicaciones PaaS gratuita. La documentación de la herramienta se encuentra en el siguiente enlace: https://devcenter.heroku.com/ 
+* **Codacy**: de gran utilidad para el índice de calidad del código, cobertura de pruebas en el código, etc. La documentación de la herramienta se encuentra en el siguiente enlace: https://docs.codacy.com/ 
 
 A continuación explicaremos con más detalle cómo funcionan estas herramientas y la utilidad que se les ha dado en nuestro proyecto. 
 
