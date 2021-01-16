@@ -1,1 +1,0 @@
-Integración con otros equipos
