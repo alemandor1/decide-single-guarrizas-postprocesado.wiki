@@ -12,3 +12,4 @@ Bienvenido a la wiki de decide-single-guarrizas-postprocesado!
 
 ## Enlaces de interés:
 * [Repositorio del proyecto](https://github.com/alemandor1/decide-single-guarrizas-postprocesado)
+* [Diario del Proyecto](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/wiki/Diario-del-equipo)
