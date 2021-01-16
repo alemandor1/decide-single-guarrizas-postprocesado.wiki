@@ -18,6 +18,7 @@ Nuestra labor consiste en ofrecer nuevas funcionalidades al postprocesado de una
 ## Indicadores del proyecto
 
 
+
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 * **Commits**: commits hechos por cada miembro del equipo.
 * **LoC (líneas de código)**: las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros.
