@@ -249,97 +249,7 @@ En este test, se crea un tipo data, que contiene el tipo de votación, las opcio
 Para los resultados esperados, se ha consultado una página web externa que te realiza el cálculo según el número de votos y el número de escaños a asignar, siguiendo la ley d’Hont. [5]
 Vamos a explicar la asignación de escaños mediante una tabla:
 
-
-OPT 1
-OPT 2
-OPT 3
-OPT 4
-OPT 5
-OPT 6
-Votos
-12000
-140000
-110000
-205000
-150000
-16000
-Escaño 1
-(12000/1) = 12000
-(140000/1) = 140000
-(110000/1) = 110000
-(205000/1) = 205000
-(150000/1) = 150000
-(16000/1) = 16000
-Escaño 2
-(12000/1) = 12000
-(140000/1) = 140000
-(110000/1) = 110000
-(205000/2) = 102500
-(150000/1) = 150000
-(16000/1) = 16000
-Escaño 3
-(12000/1) = 12000
-(140000/1) = 140000
-(110000/1) = 110000
-(205000/2) = 102500
-(150000/2) = 75000
-(16000/1) = 16000
-Escaño 4
-(12000/1) = 12000
-(140000/2) = 60000
-(110000/1) = 110000
-(205000/2) = 102500
-(150000/2) = 75000
-(16000/1) = 16000
-Escaño 5
-(12000/1) = 12000
-(140000/2) = 60000
-(110000/2) = 55000
-(205000/2) = 102500
-(150000/2) = 75000
-(16000/1) = 16000
-Escaño 6
-(12000/1) = 12000
-(140000/2) = 60000
-(110000/2) = 55000
-(205000/3) = 68333
-(150000/2) = 75000
-(16000/1) = 16000
-Escaño 7
-(12000/1) = 12000
-(140000/2) = 60000
-(110000/2) = 55000
-(205000/3) = 68333
-(150000/3) = 50000
-(16000/1) = 16000
-Escaño 8
-(12000/1) = 12000
-(140000/2) = 60000
-(110000/2) = 55000
-(205000/4) = 51250
-(150000/3) = 50000
-(16000/1) = 16000
-Escaño 9
-(12000/1) = 12000
-(140000/3) = 46666
-(110000/2) = 55000
-(205000/4) = 51250
-(150000/3) = 50000
-(16000/1) = 16000
-Escaño 10
-(12000/1) = 12000
-(140000/3) = 46666
-(110000/3) = 36666
-(205000/4) = 51250
-(150000/3) = 50000
-(16000/1) = 16000
-Escaños asignados
-0
-2
-2
-4
-2
-0
+[![tabladhont.png](https://i.postimg.cc/wTyX6tpk/tabladhont.png)](https://postimg.cc/SJ42dxjX)
  
 En conclusión, comprobamos manualmente que la asignación de escaños es correcta con respecto al tipo de votación usado, que en este caso es DHONT.
 [3] Documentación y ejemplos Ley d’Hont: Sistema D'Hondt
@@ -390,59 +300,8 @@ Para llamar al método, se pregunta el type y si corresponde con DANISH se ejecu
 
 Este es un ejemplo de test para este método para comprobar que el resultado obtenido es el esperado. En este caso se señala el type de nuestro test, el número de escaños y la lista de opciones presentes en la votación. Justo debajo se muestra la lista expected_result, que debe coincidir con la salida de nuestro método. Se comprueba que la respuesta http devuelva el código de estado 200 OK. Por último, se comprueba que coincida el valor devuelto por el método con la lista definida en expected_result.
 A continuación vamos a explicar la asignación de escaños mediante una tabla:
- 
-OPCIÓN
-VOTOS
-1
-4
-7
-10
-13
-16
-19
-22
-OPTION 1
-296729
-296729
-74182
-42389
-29672
-22825
-18545
-15617
-13487
-OPTION 2
-46573
-46573
-11643
-6653
-4657
-3582
-2910
-2451
-2116
-OPTION 3
-44227
-44227
-11056
-6318
-4422
-3402
-2764
-2327
-2010
-OPTION 4
-25410
 
-
-25410
-6352
-3630
-2541
-1954
-1588
-1337
-1155
+[![tabladanish.png](https://i.postimg.cc/CKjJwRb2/tabladanish.png)](https://postimg.cc/xk1LRTxG)
  
 Quedando así asignado 5 escaños para la option1 y un escaño para cada uno de las opciones restantes.
 
@@ -565,8 +424,9 @@ El test que se muestra abajo es un test de ejemplo, para comprobar la correcta f
         self.assertEqual(values, expected_result)
 
 A continuación vamos a explicar la asignación de escaños mediante esta tabla:
-
+[![tablaimperiali.png](https://i.postimg.cc/0N8KJjLF/tablaimperiali.png)](https://postimg.cc/75WZFHPn)
 [1]
+
 Se puede ver el número de votos de cada partido; para asignar los escaños, realizamos el método Imperiali, anteriormente explicado. Como en este caso queda un escaño por asignar todavía, debemos realizar la corrección por el método del resto mayor; en este test, el escaño sobrante se le asigna a la primera opción, ya que es la que más votos residuo tiene.
 
 [1]Tabla consultada de Wikipedia: https://es.wikipedia.org/wiki/Imperiali 
@@ -676,8 +536,14 @@ Este es un ejemplo de test para este método para comprobar que el resultado obt
  
 A continuación vamos a explicar la asignación de escaños mediante estas tablas:
 En la primera tabla, se elige los partidos que pueden optar a escaños. El partido D es el único partido en el que el total de sus votos no supera el límite, por lo que no optará a ningún escaño. 
+
+[![tablahungtintonhill.png](https://i.postimg.cc/fy49yCZj/tablahungtintonhill.png)](https://postimg.cc/mzwD6QPt)
 [1]
-En esta tabla, se calcula las raíces cuadradas hasta poder conseguir asignar todos los escaños posibles ya que, en este caso, ningún partido tiene la cuota como número entero. [1]
+
+En esta tabla, se calcula las raíces cuadradas hasta poder conseguir asignar todos los escaños posibles ya que, en este caso, ningún partido tiene la cuota como número entero.
+
+[![tablahungtintonhill2.png](https://i.postimg.cc/1RctDsKZ/tablahungtintonhill2.png)](https://postimg.cc/K4jx2XV9)
+[1]
 
 [1] Consultado de Wikipedia: https://es.wikipedia.org/wiki/Método_Huntington-Hill
 
@@ -703,7 +569,7 @@ Esta línea es la 125 de la clase models.py del módulo voting. En él, se devue
 Esta línea es la 26 de la clase views.py del módulo voting. Se han añadido los atributos tipo y numEscanos para que sean mostrados en la vista cuando se crea la votación.
 Test de tipo de Votación y número de escaños en Voting
 
- def test_create_voting_metodos_votacion(self):
+  def test_create_voting_metodos_votacion(self):
         self.login()
         data = {
             'name': 'Example',
@@ -725,7 +591,7 @@ Test de tipo de Votación y número de escaños en Voting
         }
         response = self.client.post('/voting/', data, format='json')
         self.assertEqual(response.status_code, 201)
-
+ 
 En este test, comprobamos que, estando logueado como administrador (self.login()), pasándole los mismos datos a todas las comprobaciones, únicamente cambiando el tipo de votación la respuesta es 200 OK. Lo que se quiere comprobar con este test, es que se comunica correctamente con el módulo postproc y recibe todos los atributos pasados.
 En el trozo de código anterior, solo se especifican 2 de ellos, en la clase test.py del módulo voting existe una comprobación para cada tipo de votación.
 
