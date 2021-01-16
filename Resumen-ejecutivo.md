@@ -14,6 +14,13 @@ Nuestra labor consiste en ofrecer nuevas funcionalidades al postprocesado de una
 
 * **Método Imperiali**: Método de postprocesado de una votación que se utilizó en Italia, entre los años 1956 y 1991. Este método consiste en aplicar una fórmula con el fin de representar el número de votos requeridos para obtener un escaño. Si se elige un número “n” de escaños y se recogen “m” votos válidos, se establece un cociente ‘q’ que servirá para repartir los votos. Este cociente se calcula de la siguiente manera: “q = m / (n+2)”, aproximando el resultado al entero más próximo. Por lo que de esta manera se hará un reparto de escaños en cuanto a la cantidad de votos recibidos por cada candidato, siendo el número de escaños el cociente de dividir el número de votos entre ‘q’. Además, si al hacer el reparto de escaños todavía queda alguno que no se le haya asignado a ningún partido, este se asignará por el método del resto mayor; en este método se le asigna el escaño al partido que más votos residuo tenga, siendo votos residuo el resto de dividir el número de votos entre ‘q’.
 
-# Indicadores del proyecto
+
 ## Indicadores del proyecto
-### Indicadores del proyecto
+
+
+La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
+* **Commits**: commits hechos por cada miembro del equipo.
+* **LoC (líneas de código)**: las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros.
+* **Test**: test nuevos realizados por cada miembro del equipo.
+* **Incidencias**: incidencias gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo.
+* **Incremento**: incremento funcional del que se ha hecho cargo cada miembro del equipo de proyecto.
