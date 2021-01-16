@@ -18,6 +18,14 @@ Nuestra labor consiste en ofrecer nuevas funcionalidades al postprocesado de una
 ## Indicadores del proyecto
 
 
+| Mienbro del equipo| Horas | Commits | LoC | Tests | Indidencias | Incremento |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
+| Calvo Durán, Fernando | HH  | XX  | YY  | ZZ  | II  | Desarrollo de la funcionalidad del método Huntington-Hill, testing y despliegue. |
+| Cubero Cruz, Pablo | HH  | XX  | YY  | ZZ  | II  | Desarrollo de la funcionalidad Ley d’Hont, testing y despliegue. |
+| García Cerrejón, Pablo | HH  | XX  | YY  | ZZ  | II  | Desarrollo de la funcionalidad Ley Sainte-Laguë, testing y despliegue. |
+| Manzano Dorado, Alejandro | HH  | XX  | YY  | ZZ  | II  | Desarrollo de la funcionalidad múltiples preguntas y método preguntas con peso, testing y despliegue. |
+| Márquez Redondo, Concepción | HH  | XX  | YY  | ZZ  | II  | Desarrollo de la funcionalidad del método Danish, testing y despliegue. |
+| Rodríguez Santiago, Javier | HH  | XX  | YY  | ZZ  | II  | Desarrollo de la funcionalidad método Imperiali, testing y despliegue. |
 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
