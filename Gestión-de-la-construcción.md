@@ -9,7 +9,7 @@ A continuación explicaremos con más detalle cómo funcionan estas herramientas
 
 
 
-# **TRAVIS**# 
+# TRAVIS
 
 Para la implementación y sincronización con Travis, hay que tener implementado y subido en GitHub una serie de archivos. Estos archivos indicarán a Travis los pasos a seguir para comprobar el funcionamiento de nuestro sistema del proyecto. Los pasos se almacenan en .travis.yml. Este archivo es el siguiente:
 
