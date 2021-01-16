@@ -18,7 +18,7 @@ Nuestra labor consiste en ofrecer nuevas funcionalidades al postprocesado de una
 ## Indicadores del proyecto
 
 
-| Mienbro del equipo| Horas | Commits | LoC | Tests | Indidencias | Incremento |
+| Miembro del equipo| Horas | Commits | LoC | Tests | Indidencias | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
 | Calvo Durán, Fernando | HH  | XX  | YY  | ZZ  | II  | Desarrollo de la funcionalidad del método Huntington-Hill, testing y despliegue. |
 | Cubero Cruz, Pablo | HH  | XX  | YY  | ZZ  | II  | Desarrollo de la funcionalidad Ley d’Hont, testing y despliegue. |
