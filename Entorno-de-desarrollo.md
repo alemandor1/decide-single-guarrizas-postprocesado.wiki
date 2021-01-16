@@ -26,4 +26,55 @@ Con esos comandos, creamos un entorno virtual llamado entornoGuarrizas y lo acti
 
 Este es el contenido de nuestro requirements.txt:
 
+[![Captura.png](https://i.postimg.cc/s2wt1S2Q/Captura.png)](https://postimg.cc/sBGnNM7s))
+
+6. Entramos en /decide-single-guarrizas-postprocesado/decide y ponemos el comando: python3 ./manage.py createsuperuser o python ./manage.py createsuperuser, una vez dentro, nos pedirá un nombre de usuario, un correo y una contraseña; meteremos los siguientes valores:
+      * username: guarrizas
+      * email: guarrizas@us.es
+      * password: egc202021
+
+Este comando sirve para crear un superusuario, que podrá iniciar sesión en la página con las credenciales introducidas.
+
+### Despliegue
+
+1. Nos metemos en /decide-single-guarrizas-postprocesado/decide
+2. Como el sistema se basa en Django, pondremos el siguiente comando para desplegar la aplicación: python3 ./manage.py runserver 0:8001
+3. La aplicación estará desplegada y lista para su uso, entrando en http://localhost:8001/admin. Ahí, podremos entrar con el usuario creado anteriormente guarrizas:egc202021 o, con un usuario que hayamos creado posteriormente.
+
+Una vez hayamos hecho todos estos pasos, cuando queramos desplegar la aplicación de nuevo, solamente tendremos que realizar los pasos del apartado ‘Despliegue’.
+
+Si tenemos conflicto con el puerto 8001 o simplemente deseamos escoger otro por algún motivo, podemos cambiarlo editando el archivo local_settings.py, que se encuentra en la ruta /decide-single-guarrizas-postprocesado/decide/, para el que recomendamos usar Visual Studio Code, aunque se podría editar con cualquier programa de edición de fichero. El cambio consistiría en modificar la línea que pone: BASEURL = 'http://localhost:8001'; deberemos poner BASEURL = 'http://localhost:puertoQueDeseo’.
+
+Tras realizar el cambio, ahora se accederá a la página entrando en la URL nueva, que será: http://localhost:puertoQueDeseo/admin.
+
+Por otro lado, la aplicación la podemos desplegar con **Docker**, que automatiza el despliegue de aplicaciones dentro de contenedores de software. El despliegue se podría hacer también con **Podman**, en lugar de Docker, si quisiéramos. Hemos aprendido a desplegar la aplicación con **Docker** en la práctica 4.
+
+Para poder hacerlo, previamente realizamos su instalación siguiendo los siguientes pasos:
+* Desinstalamos versiones antiguas: sudo apt-get remove docker docker-engine docker.io containerd runc
+* sudo apt-get update
+* Instalamos las dependencias: sudo apt-get install \
+    apt-transport-https \
+    ca-certificates \
+    curl \
+    gnupg-agent \
+    software-properties-common
+* Instalamos la llave de cifrado: curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+* Añadimos el repositorio: sudo add-apt-repository \
+   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+   $(lsb_release -cs) \
+   stable"
+* sudo apt-get update
+* Instalamos Docker: sudo apt-get install docker-ce docker-ce-cli containerd.io
+* Instalamos Docker-compose: sudo apt-get install docker-compose
+* Añadimos el usuario a docker: sudo usermod -aG docker $USER
+
+Posteriormente a la instalación de Docker, configuramos nuestro proyecto para lanzarlo con la herramienta, para ello seguimos los siguientes pasos:
+* Accedemos a la carpeta Docker: /decide-single-guarrizas-postprocesado/docker
+* Creamos el archivo Dockerfile, donde quedan reflejados los pasos a seguir para configurar el despliegue. En él se define las dependencias a instalar, se clona el repositorio y se instala los requisitos, y por último, volcamos el contenido de local_settings.py en el archivo docker-settings.py
+
+[![Captura2222.png](https://i.postimg.cc/hjwTZMSq/Captura2222.png)](https://postimg.cc/hzLXfLzC))
+
+
+
+
 
