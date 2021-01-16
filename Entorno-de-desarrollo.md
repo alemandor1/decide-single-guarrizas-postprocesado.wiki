@@ -74,6 +74,9 @@ Posteriormente a la instalación de Docker, configuramos nuestro proyecto para l
 
 [![Captura2222.png](https://i.postimg.cc/hjwTZMSq/Captura2222.png)](https://postimg.cc/hzLXfLzC))
 
+* Modificamos el contenido del archivo docker-compose.yml donde quedan definidos los contenedores que vamos a lanzar.
+* Para finalizar, lanzamos la aplicación con Docker con el comando: docker-compose up
+* Accedemos a la URL: 'http://localhost:puertoEscogido” en nuestro caso, 'http://localhost:8000”
 
 
 
