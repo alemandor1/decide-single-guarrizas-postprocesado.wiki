@@ -11,4 +11,4 @@ Bienvenido a la wiki de decide-single-guarrizas-postprocesado!
 * [Rodríguez Santiago, Javier](https://github.com/javrodsan5)
 
 ## Enlaces de interés:
-* [Repositorio del poryecto](https://github.com/alemandor1/decide-single-guarrizas-postprocesado)
+* [Repositorio del proyecto](https://github.com/alemandor1/decide-single-guarrizas-postprocesado)
