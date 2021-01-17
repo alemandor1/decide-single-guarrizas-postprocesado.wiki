@@ -1,6 +1,6 @@
 **GESTIÓN DE LIBERACIONES**
 
-** Proceso para las liberaciones.
+**Proceso para las liberaciones.
 
 Para las liberaciones usamos el sistema de integración continua. Cada vez que se detecta un cambio en cualquier rama, Travis realiza los test para verificar que funcionan correctamente.
 
