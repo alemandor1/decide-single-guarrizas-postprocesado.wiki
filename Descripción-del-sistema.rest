@@ -5,15 +5,24 @@ Este subsistema contiene múltiples componentes, pero hemos enfocado principalme
 En el framework de Django, views.py llevan a cabo el procesamiento de datos y la lógica de negocio, comunicándose a su vez con los archivos models.py encargados de funcionar como interfaz entre la aplicación y la base de datos.
 
 Las mejoras y cambios que hemos desarrollado en este subsistema son los siguientes: 
-* Implementar la función de múltiples preguntas.
-* Implementar función preguntas con peso.
-* Implementar el algoritmo de Sainte-Laguë.
-* Implementar el algoritmo Ley D’Hont.
-* Implementar el algoritmo Imperiali.
-* Implementar el algoritmo Huntington-Hill.
-* Implementar el algoritmo Danish.
-* Implementar selección de tipo de votación.
-* Implementar introducción del número de escaños a repartir en la votación.
+
+ - Implementar la función de múltiples preguntas.
+
+ - Implementar función preguntas con peso.
+
+ - Implementar el algoritmo de Sainte-Laguë.
+
+ - Implementar el algoritmo Ley D’Hont.
+
+ - Implementar el algoritmo Imperiali.
+
+ - Implementar el algoritmo Huntington-Hill.
+
+ - Implementar el algoritmo Danish.
+
+ - Implementar selección de tipo de votación.
+
+ - Implementar introducción del número de escaños a repartir en la votación.
 
 En este apartado se explica los métodos implementados por cada uno de los miembros del equipo tanto desde el punto de vista funcional como arquitectónico. Se procederá a detallar de manera técnica y funcional los métodos para postprocesar las votaciones y sus respectivos test para probar el funcionamiento.
 
