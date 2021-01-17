@@ -18,7 +18,7 @@ Nuestra labor consiste en ofrecer nuevas funcionalidades al postprocesado de una
 ## Indicadores del proyecto
 
 
-| Miembro del equipo| Horas | Commits | LoC | Tests | Indidencias | Incremento |
+| Miembro del equipo| Horas | Commits | LoC | Tests | Incidencias | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
 | Calvo Durán, Fernando | 48:27  | [16](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/commits?author=fercaldur)  | 519  | 10  | [25](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/issues?q=is%3Aissue+assignee%3Afercaldur) | Desarrollo de la funcionalidad del método Huntington-Hill, testing y despliegue. |
 | Cubero Cruz, Pablo | 48:37  | [22](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/commits?author=pabcubcru)  | 611  | 8 | [31](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/issues?q=is%3Aissue+assignee%3Apabcubcru) | Desarrollo de la funcionalidad Ley d’Hont, testing y despliegue. |
