@@ -26,7 +26,7 @@ Además, al usar un repositorio público en GitHub, permite que otros interesado
 
 **GESTIÓN DE DESPLIEGUE**
 
-* **Proceso para el despliegue**
+**Proceso para el despliegue**
 
 Para el despliegue en local, utilizamos un entorno virtual para cumplir con los requisitos necesarios para ejecutar e implementar los cambios realizados en el proyecto.
 
