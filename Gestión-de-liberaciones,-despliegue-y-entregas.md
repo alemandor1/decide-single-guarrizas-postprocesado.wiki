@@ -91,7 +91,7 @@ La información anteriormente redactada así como los comandos a ejecutar sobre 
 
 **GESTIÓN DE ENTREGAS**
 
-* **Proceso para las entregas**
+**Proceso para las entregas**
 
 La fecha de las entregas vienen definidas por el calendario de la asignatura. Se desarrollará el contenido de cada entrega dentro del tiempo estimado para cada milestone, para que el día de la entrega esté todo correctamente realizado. Todos los cambios que estén realizados estarán en la rama develop con OK en todos los indicadores de calidad. De esta manera, garantizamos que no haya conflictos en los días cercanos a la entrega del milestone.
 
