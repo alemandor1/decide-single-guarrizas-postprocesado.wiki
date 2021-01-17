@@ -111,7 +111,7 @@ Se realizarán 5 entregas:
 
 * M4: la fecha es el 5 de febrero de 2021. Corresponde a proyectos los cuales necesitan mejoras o no complen con los requisitos mínimos. Solo se realizará esta entrega si es necesario.
 
-* **Política de nombramiento e identificación de los entregables**
+**Política de nombramiento e identificación de los entregables**
 
 Como se puede ver en nuestro tablero de ZenHub y en consenso de todo el equipo de trabajo, cada issue tiene una etiqueta donde se ve el milestone al que pertenece cada una de ellas, para así facilitar la identificación de los entregables y llevar un control de las versiones.
 
