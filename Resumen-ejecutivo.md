@@ -25,8 +25,8 @@ Nuestra labor consiste en ofrecer nuevas funcionalidades al postprocesado de una
 | García Cerrejón, Pablo | 44:24  | [15](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/commits?author=pabgarcer)  | 447  | 6 | [24](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/issues?q=is%3Aissue+assignee%3Apabgarcer) | Desarrollo de la funcionalidad Ley Sainte-Laguë, testing y despliegue. |
 | Manzano Dorado, Alejandro | 46:42  | [23](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/commits?author=alemandor1)  | 401 | 10  | [31](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/issues?q=is%3Aissue+assignee%3Aalemandor1+) | Desarrollo de la funcionalidad múltiples preguntas y método preguntas con peso, testing y despliegue. |
 | Márquez Redondo, Concepción | 47:24  | [17](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/commits?author=conmarred)  | 694  | 7  | [29](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/issues?q=is%3Aissue+assignee%3Aconmarred) | Desarrollo de la funcionalidad del método Danish, funcionalidad tipo de votación, funcionalidad número de escaños, testing y despliegue. |
-| Rodríguez Santiago, Javier | 47:53  | [13](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/commits?author=javrodsan5)  | 411  | 11  | [22](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/issues?q=is%3Aissue+assignee%3Ajavrodsan5)| Desarrollo de la funcionalidad método Imperiali, testing y despliegue. |
-
+| Rodríguez Santiago, Javier | 47:53  | [13](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/commits?author=javrodsan5)  | 411  | 9  | [22](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/issues?q=is%3Aissue+assignee%3Ajavrodsan5)| Desarrollo de la funcionalidad método Imperiali, testing y despliegue. |
+|Total| 283 | 106  | 3083  | 52 | 163 |-------- |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 * **Commits**: commits hechos por cada miembro del equipo.
