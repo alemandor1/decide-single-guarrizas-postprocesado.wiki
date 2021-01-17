@@ -57,17 +57,16 @@ Una vez se resuelve la incidencia, se realizará un pull-request y se hará merg
 
 **Ejemplo de incidencia:**
 
-Título: Implementación de cambio “Algoritmo Danish”
+**Título**: Implementación de cambio “Algoritmo Danish”
 
-Descripción: (opcional) Implementar cambio funcional del Algoritmo Danish. Para implementar este cambio es necesario modificar también el subsistema 
-
+**Descripción**: (opcional) Implementar cambio funcional del Algoritmo Danish. Para implementar este cambio es necesario modificar también el subsistema 
 Voting además del subsistema Postprocesado.
 
-Milestone: M2
+**Milestone**: M2
 
-Estimación: 5
+**Estimación**: 5
 
-Etiquetas: enhancement, high priority
+**Etiquetas**: enhancement, high priority
 
 [Ejemplo real de incidencia interna](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/issues/95)
 
@@ -94,21 +93,21 @@ En el caso de que nuestro proyecto consistiera en la integración de distintos e
 
 Un ejemplo de una posible plantilla sería esta:
 
-Título: Nombre de la incidencia y subgrupo al que afecta.
+**Título**: Nombre de la incidencia y subgrupo al que afecta.
 
-Descripción: Describir la incidencia y nombrar a los módulos que afecta.
+**Descripción**: Describir la incidencia y nombrar a los módulos que afecta.
 
-Milestone: Milestone al que pertenece.
+**Milestone**: Milestone al que pertenece.
 
-Estimación: Puntos de historia estimados.
+**Estimación**: Puntos de historia estimados.
 
-Etiquetas: tipo de incidencia, prioridad de la incidencia
+**Etiquetas**: tipo de incidencia, prioridad de la incidencia, subsistema de incidencia.
 
-Asignados: Grupo responsable.
+**Asignados**: Grupo responsable.
 
-Instrucciones: Explicar los pasos a seguir para reproducir la incidencia.
+**Instrucciones**: Explicar los pasos a seguir para reproducir la incidencia.
 
-Resultado deseado: Explicar cuál es el resultado esperado.
+**Resultado deseado**: Explicar cuál es el resultado esperado.
 
 
 El procedimiento a seguir para crear una incidencia externa es el siguiente:
