@@ -59,9 +59,9 @@ Pasos a seguir para realizar el cambio:
 
 15. Realizar un merge a la rama principal (master), usando los siguientes comandos:
 
-> _git checkout master_: Cambia a la rama principal (master)
+> _git checkout master_ => Cambia a la rama principal (master)
 
->  _git merge --no-ff RAMA_NUEVA_: Añade los cambios implementados a la rama principal desde la rama nueva.
+>  _git merge --no-ff RAMA_NUEVA_ => Añade los cambios implementados a la rama principal desde la rama nueva.
 
 > _git push_ e introducir credenciales
 
