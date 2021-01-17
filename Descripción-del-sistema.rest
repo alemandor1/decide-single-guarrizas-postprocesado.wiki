@@ -28,7 +28,7 @@ Para que estas mejoras figurasen en la aplicación visualmente, se tuvo que real
 
 Para aplicar los cambios, se ha modificado el modelo Voting del archivo models.py del subsistema Voting, incluyendo el número de escaños que se le quiere asignar a la votación y los nuevos tipos de postprocesado para la votación. 
 
-En este apartado se explica los métodos implementados por cada uno de los miembros del equipo tanto desde el punto de vista funcional como arquitectónico. Se procederá a detallar de manera técnica y funcional los métodos para postprocesar las votaciones y sus respectivos test para probar el funcionamiento.
+A continuación, se explica los métodos implementados por cada uno de los miembros del equipo tanto desde el punto de vista funcional como arquitectónico. Se procederá a detallar de manera técnica y funcional los métodos para postprocesar las votaciones y sus respectivos test para probar el funcionamiento.
 
 **Método de Preguntas múltiples**
 
