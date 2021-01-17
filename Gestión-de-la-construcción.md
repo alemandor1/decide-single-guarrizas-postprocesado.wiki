@@ -13,7 +13,7 @@ A continuación explicaremos con más detalle cómo funcionan estas herramientas
 
 Para la implementación y sincronización con Travis, hay que tener implementado y subido en GitHub una serie de archivos. Estos archivos indicarán a Travis los pasos a seguir para comprobar el funcionamiento de nuestro sistema del proyecto. Los pasos se almacenan en **.travis.yml**. Este archivo es el siguiente:
 
-
+![](https://i.postimg.cc/28LrFZBH/capturatest.jpg)
 
 Para ellos definimos varios indicadores o parámetros, como por ejemplo el primero es **language**, que define qué tipo de lenguaje va a ser usado en el proyecto, que en este caso es python. También se define la versión a ser usada para este lenguaje, en el parámetro **python**.
 Seguido, se define el tipo de entorno que va ser usado, en este caso **Django**. La base de datos es un aspecto muy importante, ya que en ella se trata el almacenamiento de todos los datos de manera temporal durante la construcción, la cual, en este caso usaremos **postgres**, para la que también se define la versión y el puerto.
@@ -60,10 +60,7 @@ Trabajar con Heroku nos permite el despliegue de nuestra aplicación de manera g
 
 * **Procfile**: como se indica en los comentarios, se prepara el repositorio para el despliegue con la ayuda del archivo _manage.py_ que se encuentra en la carpeta decide y se lanza Decide con ayuda de gunicorn, definido como dependencia en el archivo _requirements.txt_. 
 
-% prepara el repositorio para su despliegue. 
-release: sh -c 'cd decide && python manage.py migrate'
-% especifica el comando para lanzar Decide 
-web: sh -c 'cd decide && gunicorn decide.wsgi --log-file -'
+![](https://i.postimg.cc/9MqHt3DD/capturatest2.jpg)
 
 * **settings.py**: se modificó la url base en el atributo _BASEURL_, se añadió el atributo _APIS = {}_ y se añadió las dependencias de django-heroku. 
 * **requirements.txt**: se añadió las dependencias gunicorn y django_heroku. 
