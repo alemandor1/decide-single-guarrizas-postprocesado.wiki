@@ -4,7 +4,7 @@ Este subsistema contiene múltiples componentes, pero hemos enfocado principalme
 
 En el framework de Django, views.py llevan a cabo el procesamiento de datos y la lógica de negocio, comunicándose a su vez con los archivos models.py encargados de funcionar como interfaz entre la aplicación y la base de datos.
 
-Las mejoras y cambios que hemos desarrollado en este subsistema son los siguientes: 
+Las mejoras y cambios que hemos desarrollado en el subsistema postprocesado son los siguientes: 
 
  - Implementar la función de múltiples preguntas.
 
@@ -19,6 +19,8 @@ Las mejoras y cambios que hemos desarrollado en este subsistema son los siguient
  - Implementar el algoritmo Huntington-Hill.
 
  - Implementar el algoritmo Danish.
+
+Para que estas mejoras figurasen en la aplicación visualmente, se tuvo que realizar también las siguientes mejoras y cambios en el subsistema Voting: 
 
  - Implementar selección de tipo de votación.
 
