@@ -9,9 +9,9 @@ Pasos a seguir para realizar el cambio:
 
 3. Arrancar la máquina virtual, entrar en el entorno virtual y acceder a la carpeta del repositorio. Existen dos casos posibles:
 
-> En caso de no tener la carpeta del repositorio, ejecutar dentro de la carpeta compartida: _git clone URL_REPOSITORIO_GIT_.
+>  En caso de no tener la carpeta del repositorio, ejecutar dentro de la carpeta compartida: _git clone URL_REPOSITORIO_GIT_.
 
-> En caso de tenerla, hay que actualizarlo a la última versión ejecutando el comando: _git pull_.
+>  En caso de tenerla, hay que actualizarlo a la última versión ejecutando el comando: _git pull_.
 
 4. Crear una rama y cambiar a ella a partir de la rama principal, ejecutando el comando: _git checkout -b RAMA_NUEVA master_.
 
