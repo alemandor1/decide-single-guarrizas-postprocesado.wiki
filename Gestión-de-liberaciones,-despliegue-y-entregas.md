@@ -59,7 +59,7 @@ Con esto, le diremos a la aplicación qué versión de Python queremos que utili
 * 12 - git push heroku master
 Con este comando subiremos a Heroku todos los archivos que tengamos en nuestra rama master. Tras ejecutar este comando, ya podremos acceder a nuestra aplicación de Decide remotamente, visitando la URL que nos ha proporcionado Heroku.
 
-Nuestra última versión de la aplicación Decide se encuentra desplegada en el siguiente enlace: https://guarrizas-postproc.herokuapp.com
+Nuestra última versión de la aplicación Decide se encuentra desplegada en Heroku en el siguiente enlace: https://guarrizas-postproc.herokuapp.com
 
 La información anteriormente redactada así como los comandos a ejecutar sobre cómo desplegar Decide en Heroku ha sido extraída de Despliegue de aplicaciones: PaaS - Wiki de EGC 
 
