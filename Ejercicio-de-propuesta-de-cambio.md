@@ -51,7 +51,7 @@ Pasos a seguir para realizar el cambio:
 
 > _git push_ e introducir credenciales
 
-14. Comprobar que _Travis_ se ha ejecutado correctamente (passed) en la rama creada anteriormente y los parámetros de _Codacy _cumplen con los [estándares de calidad](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#indicadores-de-calidad) definidos. Existen dos opciones:
+14. Comprobar que _Travis_ se ha ejecutado correctamente (passed) en la rama creada anteriormente y los parámetros de _Codacy_ cumplen con los [estándares de calidad](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#indicadores-de-calidad) definidos. Existen dos opciones:
 
 > Se ejecuta correctamente y sigue los parámetros de calidad: Se pasa al siguiente paso.
 
