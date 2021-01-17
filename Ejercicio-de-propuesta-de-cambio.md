@@ -65,6 +65,6 @@ Pasos a seguir para realizar el cambio:
 
 > _git push_ e introducir credenciales
 
-13. Comprobar que _Travis_ se ejecuta correctamente en la rama principal y la aplicación se despliega en _Heroku_ con el nuevo incremento.
+16. Comprobar que _Travis_ se ejecuta correctamente en la rama principal y la aplicación se despliega en _Heroku_ con el nuevo incremento.
 
-14. Pasar la incidencia de la prueba a _CLOSED_.
+17. Pasar la incidencia de la prueba a _CLOSED_.
