@@ -56,11 +56,20 @@ Una vez se resuelve la incidencia, se realizará un pull-request y se hará merg
 * No exista ningún problema con el pull-request y merge: se pasará la incidencia al estado Closed del tablero KanBan. 
 
 **Ejemplo de incidencia:**
+
 Título: Implementación de cambio “Algoritmo Danish”
-Descripción: (opcional) Implementar cambio funcional del Algoritmo Danish. Para implementar este cambio es necesario modificar también el subsistema Voting además del subsistema Postprocesado.
+
+Descripción: (opcional) Implementar cambio funcional del Algoritmo Danish. Para implementar este cambio es necesario modificar también el subsistema 
+
+Voting además del subsistema Postprocesado.
+
 Milestone: M2
+
 Estimación: 5
+
 Etiquetas: enhancement, high priority
+
+[Ejemplo real de incidencia interna](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/issues/95)
 
 El título será obligatorio mientras que la descripción será opcional. La descripción será obligatoria en caso de que el título de la incidencia no sea lo suficientemente claro o se necesite mayor explicación de la incidencia para poder realizarla.
 
@@ -86,17 +95,21 @@ En el caso de que nuestro proyecto consistiera en la integración de distintos e
 Un ejemplo de una posible plantilla sería esta:
 
 Título: Nombre de la incidencia y subgrupo al que afecta.
+
 Descripción: Describir la incidencia y nombrar a los módulos que afecta.
+
 Milestone: Milestone al que pertenece.
+
 Estimación: Puntos de historia estimados.
+
 Etiquetas: tipo de incidencia, prioridad de la incidencia
+
 Asignados: Grupo responsable.
 
 Instrucciones: Explicar los pasos a seguir para reproducir la incidencia.
 
 Resultado deseado: Explicar cuál es el resultado esperado.
 
-[Ejemplo real de incidencia](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/issues/78)
 
 El procedimiento a seguir para crear una incidencia externa es el siguiente:
 1. Creamos la incidencia desde nuestro repositorio siguiendo el modelo de plantilla descrito anteriormente.
