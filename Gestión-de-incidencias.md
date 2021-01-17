@@ -76,7 +76,7 @@ El título será obligatorio mientras que la descripción será opcional. La des
 
 En nuestro caso, al ser un equipo de tipo single no interactuamos con otros subequipos por lo que no gestionamos incidencias externas. Sin embargo, tendremos una gestión de incidencias externas. Además de los tipos de etiquetas anteriormente mencionados en la gestión de incidencias internas, existirá un nuevo tipo de etiqueta obligatorio. El nuevo tipo de etiqueta es el siguiente: 
 
-* Subsistema de incidencia: 
+* **Subsistema de incidencia**: 
   * auth: la incidencia pertenece al subsistema Autenticación. 
   * booth: la incidencia pertenece al subsistema Cabina.
   * census: la incidencia pertenece al subsistema Censo.
