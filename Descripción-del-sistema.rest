@@ -250,7 +250,7 @@ Vamos a explicar la asignación de escaños mediante una tabla:
 
 [![tabladhont.png](https://i.postimg.cc/wTyX6tpk/tabladhont.png)](https://postimg.cc/SJ42dxjX)
  
-En conclusión, comprobamos manualmente que la asignación de escaños es correcta con respecto al tipo de votación usado, que en este caso es DHONT.
+En conclusión, comprobamos manualmente que la asignación de escaños es correcta con respecto al tipo de votación usado, que en este caso es DHONT.\n
 [3] Documentación y ejemplos Ley d’Hont: Sistema D'Hondt
 [5] Cálculo reparto escaños: http://cadpea.ugr.es/Calculo_simulaSimple.aspx
  
