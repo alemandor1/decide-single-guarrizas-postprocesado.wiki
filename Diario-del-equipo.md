@@ -20,11 +20,11 @@ Rodríguez Santiago, Javier
 
 
 Resumen de total de reuniones empleadas en el equipo
-1. Total de reuniones: 17
+1. Total de reuniones: 15
 1. Total de reuniones presenciales: 0
-1. Total de reuniones virtuales: 17
+1. Total de reuniones virtuales: 15
 1. Total de tiempo empleado en reuniones presenciales: 0
-1. Total de tiempo empleado en reuniones virtuales: 340 min
+1. Total de tiempo empleado en reuniones virtuales: 4108 min
 
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes.
@@ -110,4 +110,7 @@ La nomenclatura de los acuerdos es: Acuerdo <año>-<nºreunión>-<nº del acuerd
 ## **ACTA 2021-15**
 * Asistentes: Calvo Durán, Fernando, Cubero Cruz, Pablo, García Cerrejón, Pablo, Manzano Dorado, Alejandro, Márquez Redondo, Concepción y Rodríguez Santiago, Javier.
 * Acuerdos tomados:
-  - Acuerdo 2021-15-01: Preparación de defensa M3.
+  - Acuerdo 2021-15-01: Revisión general del proyecto.
+  - Acuerdo 2021-15-02: Elaboración del video para el M3.
+
+
