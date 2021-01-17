@@ -20,7 +20,7 @@ Nuestra labor consiste en ofrecer nuevas funcionalidades al postprocesado de una
 
 | Miembro del equipo| Horas | Commits | LoC | Tests | Indidencias | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
-| Calvo Durán, Fernando | HH  | [18](https://avatars2.githubusercontent.com/u/60982676?s=460&u=efb07ae8424af81c24364e807d8b6ad82fbd0a93&v=4)  | YY  | ZZ  | II  | Desarrollo de la funcionalidad del método Huntington-Hill, testing y despliegue. |
+| Calvo Durán, Fernando | HH  | [18](https://github.com/alemandor1/decide-single-guarrizas-postprocesado/commits?author=fercaldur)  | YY  | ZZ  | II  | Desarrollo de la funcionalidad del método Huntington-Hill, testing y despliegue. |
 | Cubero Cruz, Pablo | HH  | XX  | YY  | ZZ  | II  | Desarrollo de la funcionalidad Ley d’Hont, testing y despliegue. |
 | García Cerrejón, Pablo | HH  | XX  | YY  | ZZ  | II  | Desarrollo de la funcionalidad Ley Sainte-Laguë, testing y despliegue. |
 | Manzano Dorado, Alejandro | HH  | XX  | YY  | ZZ  | II  | Desarrollo de la funcionalidad múltiples preguntas y método preguntas con peso, testing y despliegue. |
