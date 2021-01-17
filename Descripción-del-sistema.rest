@@ -1,6 +1,7 @@
 El subsistema mejorado por nuestro equipo de trabajo es el módulo de postprocesado, que es el último módulo del sistema Decide y de gran importancia ya que la funcionalidad del sistema termina en este. Este sistema mantiene una relación directa con los subsistemas de votación y visualización, ya que, procesa la información obtenida del módulo voting que posteriormente pasará al módulo de visualización. En este módulo, se le asigna una puntuación a las votaciones según el tipo de postprocesado que se elija. Nuestro incremento ha consistido en crear 6 nuevos tipos de postprocesado, uno por cada miembro del equipo.
 
 Este subsistema contiene múltiples componentes, pero hemos enfocado principalmente nuestro desarrollo en dos de ellos, views.py y tests.py. En views.py es donde hemos implementado los distintos métodos para procesar las votaciones, y en tests.py es donde comprobamos el correcto funcionamiento de los algoritmos implementados, mediante las pruebas unitarias asociadas a cada incremento.
+
 En el framework de Django, views.py llevan a cabo el procesamiento de datos y la lógica de negocio, comunicándose a su vez con los archivos models.py encargados de funcionar como interfaz entre la aplicación y la base de datos.
 
 Cambios en el proyecto:
