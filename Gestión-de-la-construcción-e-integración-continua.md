@@ -24,13 +24,11 @@ Para Codacy, ha sido necesario agregar el parámetro _CODACY_PROJECT_TOKEN_ en l
 
 Antes de lanzar los tests, se deben realizar unos comandos, los cuales configuran el archivo _travis_local_settings.py_, crean el usuario, crean la base de datos y migran los datos a la base de datos. Cuando todo lo anterior está finalizado, con los tres comandos del campo script se lanzan los tests, y a su vez se genera un reporte coverage.xml que será redirigido a **codacy**, que mostrará el porcentaje de cobertura de código.
 
-Por último, se comprueba que la aplicación Heroku se despliega correctamente. Para Heroku, también ha sido necesario definir _$HEROKU_AUTH_TOKEN_ como variable de entorno en la configuración de Travis. Es una buena práctica para no dejar la api key personal al público y en vista en el archivo.
+Por último, se despliega la aplicación en Heroku, siendo necesario haber definido anteriormente _$HEROKU_AUTH_TOKEN_ como variable de entorno en la configuración de Travis. Es una buena práctica para no dejar la api key personal al público y en vista en el archivo. Travis comprueba si la aplicación de Heroku está al día respecto al _pull-request_.
 
 Al finalizar el despliegue, existen dos tipos de resultado, el correcto que se representa con un tic verde o el erróneo que se representa con una cruz roja. Ambos de ellos, son mostrados en la rama en la cual se ha desplegado de GitHub, indicando al usuario dicho resultado. También tiene la vista de la consola, donde se ha desplegado, para poder comprobar el fallo o verificar el buen funcionamiento.
 
 Cada vez que se realiza una actualización a alguna rama en GitHub, Travis se lanza automáticamente, es decir, comienza una nueva construcción y ejecución de las pruebas automáticamente, mostrando y enviando un mensaje tanto en la interfaz de usuario como en el propio correo de los integrantes del proyecto sobre el resultado de la construcción. 
-
-
 
 
 ## GITHUB
@@ -52,22 +50,11 @@ Codacy se ejecuta cuando se realiza la construcción de Travis, llegando el repo
 También, Codacy entra en juego cuando se realiza un _pull-request_ o _merge_ en cualquier rama del repositorio del proyecto, actualizando los atributos de calidad respecto a la rama actualizada debido al _pull-request_ o _merge_. 
 
 
-
-
 ## HEROKU
 
-Trabajar con Heroku nos permite el despliegue de nuestra aplicación de manera gratuita y sencilla. Para la integración de Heroku en nuestro proyecto, fue necesario la creación y edición de algunos archivos: 
+Trabajar con Heroku nos permite el despliegue de nuestra aplicación de manera gratuita y sencilla, despreocupándonos del mantenimiento y hardware del despliegue.
 
-* **Procfile**: como se indica en los comentarios, se prepara el repositorio para el despliegue con la ayuda del archivo _manage.py_ que se encuentra en la carpeta decide y se lanza Decide con ayuda de gunicorn, definido como dependencia en el archivo _requirements.txt_. 
-
-![](https://i.postimg.cc/9MqHt3DD/capturatest2.jpg)
-
-* **settings.py**: se modificó la url base en el atributo _BASEURL_, se añadió el atributo _APIS = {}_ y se añadió las dependencias de django-heroku. 
-* **requirements.txt**: se añadió las dependencias gunicorn y django_heroku. 
-* **runtime.txt**: se especifica la versión de python con la que desplegar la aplicación en Heroku. 
-
-La aplicación se desplegó por primera vez cuando todos los miembros del equipo realizaron sus incrementos funcionales y que además estos estuvieran reflejados en los subsistemas Voting y Visualizer. Sin embargo, se han corregido algunos errores en los incrementos funcionales y otros archivos de configuración, teniéndose que volver a desplegar una nueva versión de Decide. 
-
+La aplicación se desplegó por primera vez cuando todos los miembros del equipo realizaron sus incrementos funcionales y que además estos estuvieran reflejados en los subsistemas Voting y Visualizer. Sin embargo, se han corregido algunos errores en los incrementos funcionales y otros archivos de configuración, teniéndose que volver a desplegar una nueva versión de Decide.
 
 ## INDICADORES DE CALIDAD
 Los indicadores de calidad usados en el proyecto son los siguientes:
