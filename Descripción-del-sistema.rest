@@ -31,8 +31,8 @@ En este apartado se explica los métodos implementados por cada uno de los miemb
 **Método de Preguntas múltiples**
 
 El método siguiente define la funcionalidad de postprocesado para votaciones que contengan múltiples preguntas. Principalmente al método le pasamos por parámetros una lista de preguntas.
-En primer lugar comenzamos recorriendo cada una de las preguntas de la lista que le pasamos por parámetros, y de cada pregunta recorremos sus opciones, posteriormente por cada opción guardamos en la variable ‘postproc’ los votos que haya obtenido.
-Para finalizar, ordenamos los resultados de mayor a menor y devolvemos la solución.
+
+En primer lugar comenzamos recorriendo cada una de las preguntas de la lista que le pasamos por parámetros, y de cada pregunta recorremos sus opciones, posteriormente por cada opción guardamos en la variable ‘postproc’ los votos que haya obtenido. Para finalizar, ordenamos los resultados de mayor a menor y devolvemos la solución.
 
 Este método es llamado, cuando el atributo “type”, elegido en la vista del módulo voting, adquiere el valor “MULTIPREGUNTAS” pasándole por parámetro la lista de preguntas.
 
@@ -42,8 +42,7 @@ Este método es llamado, cuando el atributo “type”, elegido en la vista del 
 
 **Test método de Preguntas múltiples**
 
-Para probar el correcto funcionamiento del incremento funcional detallado anteriormente se realiza la siguiente prueba unitaria. En primer lugar, definimos el tipo de votación en el atributo “type”, en este caso ‘MULTIPREGUNTAS’ y a continuación creamos cuatro preguntas con sus respectivos campos “option”, “number” y “votes” que serán los votos obtenidos. En segundo lugar, definimos el resultado esperado en el campo “expected_result” de manera ordenada según el procesado. 
-Para finalizar, se comprueba que la respuesta sea 200 OK y que el resultado final sea el esperado.
+Para probar el correcto funcionamiento del incremento funcional detallado anteriormente se realiza la siguiente prueba unitaria. En primer lugar, definimos el tipo de votación en el atributo “type”, en este caso ‘MULTIPREGUNTAS’ y a continuación creamos cuatro preguntas con sus respectivos campos “option”, “number” y “votes” que serán los votos obtenidos. En segundo lugar, definimos el resultado esperado en el campo “expected_result” de manera ordenada según el procesado. Para finalizar, se comprueba que la respuesta sea 200 OK y que el resultado final sea el esperado.
 
  def test_multi_preguntas6(self):
         data = {
@@ -95,8 +94,8 @@ Para finalizar, se comprueba que la respuesta sea 200 OK y que el resultado fina
 **Método de Preguntas con peso**
 
 El método siguiente define la funcionalidad de postprocesado para votaciones que contengan preguntas cuyas opciones tengan un peso asociado. Principalmente al método le pasamos por parámetros una lista de opciones.
-En primer lugar creamos una lista vacía “out” la cual devolveremos con la solución final, el siguiente paso será recorrer la lista de opciones de la pregunta y vamos añadiendo a la lista “out” creada previamente los resultados procesados por cada opción obtenidos de la multiplicación entre sus votos conseguidos y el peso asociado a dicha opción.
-Para finalizar, ordenamos de mayor a menor la lista “out” con las soluciones procesadas y la devolvemos.
+
+En primer lugar creamos una lista vacía “out” la cual devolveremos con la solución final, el siguiente paso será recorrer la lista de opciones de la pregunta y vamos añadiendo a la lista “out” creada previamente los resultados procesados por cada opción obtenidos de la multiplicación entre sus votos conseguidos y el peso asociado a dicha opción. Para finalizar, ordenamos de mayor a menor la lista “out” con las soluciones procesadas y la devolvemos.
 
  def pesoPorPreguntas(self, options):
         out = []
@@ -114,8 +113,7 @@ Este método es llamado, cuando el atributo “type”, elegido en la vista del 
 
 **Test método de Preguntas con peso**
 
-Para probar el correcto funcionamiento del incremento funcional detallado anteriormente se realiza la siguiente prueba unitaria. En primer lugar, definimos el tipo de votación en el atributo “type”, en este caso ‘PREGUNTASPESO’ y a continuación creamos una pregunta con sus cuatro opciones con campos “option”, “number” , “votes” que serán los votos obtenidos y por último “peso”.   En segundo lugar, definimos el resultado esperado en el campo “expected_result” de manera ordenada según el procesado. 
-Para finalizar, se comprueba que la respuesta sea 200 OK y que el resultado final sea el esperado.
+Para probar el correcto funcionamiento del incremento funcional detallado anteriormente se realiza la siguiente prueba unitaria. En primer lugar, definimos el tipo de votación en el atributo “type”, en este caso ‘PREGUNTASPESO’ y a continuación creamos una pregunta con sus cuatro opciones con campos “option”, “number” , “votes” que serán los votos obtenidos y por último “peso”. En segundo lugar, definimos el resultado esperado en el campo “expected_result” de manera ordenada según el procesado. Para finalizar, se comprueba que la respuesta sea 200 OK y que el resultado final sea el esperado.
 
  def test_weight1(self):
         data = {
@@ -142,9 +140,13 @@ Para finalizar, se comprueba que la respuesta sea 200 OK y que el resultado fina
 **Método de Sainte-Laguë**
 
 El siguiente método define la funcionalidad del algoritmo de Saint-Laguë que se aplica a una votación en la fase de postprocesado. El método, toma por parámetros la lista de opciones que tiene que procesar (opciones, votos y número de la opción) y el número de escaños que debe distribuir entre las opciones.
+
 El primer paso consiste en atribuir una nueva categoría a las opciones, el atributo ‘postproc’, que guardará el registro de los escaños de cada opción. En un comienzo se iniciará a 0 para todas las opciones. 
+
 El siguiente paso será crear una copia de la lista original de opciones. El objetivo de esto es que vamos a modificar el número de votos (el cociente) por cada iteración y nosotros queremos que el método nos devuelva el procesado de votos mostrando el número de votos original. Por lo tanto, el número de votos se irá actualizando de la siguiente forma Nº de votos/(2 Nº de escaños + 1). Esta ecuación se repite cada vez que el algoritmo añade un escaño a una de las opciones. Toda esta actualización se añade a la copia de la lista que habíamos nombrado anteriormente.
+
 Ahora procesamos los votos de las opciones para hacer el reparto de escaños. Directamente descartamos realizar el procedimiento para las opciones sin votos ya que no se llevarán ningún escaño. Buscamos de la lista copiada el mayor atributo ordenado por número de votos, esa será la opción elegida que ganará un escaño. La acción de añadir un escaño a la opción si la realizamos en la lista original así que para ello necesitamos la posición que tiene dicha opción en la copia de la lista pues será la misma posición que ocupe en nuestra lista original.
+
 Una vez repartidos todos los escaños disponibles, procedemos a ordenar la lista resultante de mayor a menor según el número de escaños y devolvemos el resultado.
 
    def saintelague(self,options,numEscanos):
@@ -203,8 +205,10 @@ Un ejemplo de uno de los tests unitarios para comprobar que el resultado logrado
 **Ley d’Hont**
 
 El siguiente método define la funcionalidad de la ley d’Hont implementada para el módulo de postprocesado. Este recibe por parámetros, las opciones, que contienen el número de votos asignados para cada una, también el número de escaños a asignar entre todas las opciones. [3]
+
 El primer paso es inicializar un parámetro postproc a 0, el cual, será llamado en la vista del módulo visualizer para mostrar los resultados.
 Seguido de esto, para cada escaño, recorremos todas las opciones y calculamos el cociente para cada una de ellas, el cociente se calcula de la siguiente forma: número de votos / (número de escaños asignados a esa opción + 1), cada cociente es añadido a una lista previamente iniciada. Definidos todos los cocientes, obtenemos el índice del mayor valor de la lista que los contiene, ya que lo añadimos en el mismo orden que se encuentran las opciones. Por último, a la opción ganadora, se le suma 1 en el atributo postproc.
+
 Para finalizar, devolvemos la lista de opciones recibida por parámetro, pero con el atributo postproc definido para cada una de ellas, conteniendo el número de escaños asignado.
 
  def dHont(self, options, numEscanos):
@@ -261,6 +265,7 @@ Este método es llamado, cuando el atributo type, elegido en la vista del módul
 
 En este test, se crea un tipo data, que contiene el tipo de votación, las opciones con el recuento de votos y el número de escaños.
 Para los resultados esperados, se ha consultado una página web externa que te realiza el cálculo según el número de votos y el número de escaños a asignar, siguiendo la ley d’Hont. [5]
+
 Vamos a explicar la asignación de escaños mediante una tabla:
 
 [![tabladhont.png](https://i.postimg.cc/wTyX6tpk/tabladhont.png)](https://postimg.cc/SJ42dxjX)
@@ -274,8 +279,11 @@ En conclusión, comprobamos manualmente que la asignación de escaños es correc
 
 El siguiente método define la funcionalidad del método de Danish implementado para el módulo de postprocesado. El método recibe por parámetro options, que es el número de votos que ha obtenido cada opción, y escañosTotales, que es el número de escaños que se van a adjudicar.
 En primer lugar, creamos una lista de tamaño igual al número de escaños la cual tiene una secuencia que comienza en 1 y continua sumándole 3 al anterior. Por ejemplo: para 4 escaños la secuencia sería: 1, 4, 7, 10.
+
 La secuencia es usada para dividir el número de votos entre cada uno de los valores de la lista calculando así los cocientes. Le asignamos un campo para el recuento de escaños a cada opción inicializando a 0.
+
 En una matriz, la cual tiene el número de opciones como filas, y el número de escaños totales como columnas, guardamos los valores de cada cociente obtenido en la posición que le corresponde.
+
 Para cada posible escaño a asignar, obtenemos la posición del mayor valor de la matriz e incrementamos en 1 el número de escaños de la opción a la que corresponde el máximo valor. Modificamos el mayor valor por 0 para que deje de ser la máxima y así seguir buscando el siguiente hasta completar el número de escaños a asignar.
 
  def danish(self, options, escañosTotales):
@@ -313,6 +321,7 @@ Para llamar al método, se pregunta el type y si corresponde con DANISH se ejecu
 **Test de Danish**
 
 Este es un ejemplo de test para este método para comprobar que el resultado obtenido es el esperado. En este caso se señala el type de nuestro test, el número de escaños y la lista de opciones presentes en la votación. Justo debajo se muestra la lista expected_result, que debe coincidir con la salida de nuestro método. Se comprueba que la respuesta http devuelva el código de estado 200 OK. Por último, se comprueba que coincida el valor devuelto por el método con la lista definida en expected_result.
+
 A continuación vamos a explicar la asignación de escaños mediante una tabla:
 
 [![tabladanish.png](https://i.postimg.cc/CKjJwRb2/tabladanish.png)](https://postimg.cc/xk1LRTxG)
@@ -352,12 +361,16 @@ Quedando así asignado 5 escaños para la option1 y un escaño para cada uno de 
 
 El siguiente método define la funcionalidad del método de Imperiali implementado para el módulo de postprocesado. El método recibe por parámetro options, que es el número de votos que ha obtenido cada opción, y escañosTotales, que es el número de escaños que se van a adjudicar.
 El primer paso es almacenar los votos totales.
+
 Después, debemos comprobar que tanto el número de votos como el de escaños es mayor que 0, como que el número de votos es mayor que el número de escaños más dos, ya que sino, más adelante, podría producirse una división por cero, y debemos evitarlo. Tras comprobarlo, creamos la variable ‘q’, que es el redondeo a un número entero de la división de los votos totales entre el número de escaños más 2.
+
 El tercer paso es recorrer las opciones, que cómo hemos mencionado antes es el número de votos que ha obtenido cada opción, para asignar el número de escaños que tiene en principio cada partido. Estos, se asignan realizando la función suelo de la división (número de votos de opción/q) (Aquí ocurriría la división por cero anteriormente mencionada).
 Si ya se han asignado todos los escaños acaba el método, sino, se corrige utilizando el método del resto mayor. Se cuentan los votos de cada opción que no han sido utilizados para obtener escaños (votos residuo) y se asigna como atributo a cada opción, para luego ordenar de mayor a menor todas las opciones y asignarle el escaño restante a la primera, que será la que más votos restantes tenga.
+
 Después, le quitamos el atributo de votos restantes a cada opción, para luego en el test no tener problemas con el número de atributos y ordenamos el resultado por su puntuación.
 En el caso de que  no se cumpla la comprobación inicial de que el número de votos es mayor que el número de escaños más dos (caso totalmente irrealista, pero a tener en cuenta), debemos realizar la asignación de votos de otra forma, ya que si se realizara como antes se produciría una división por cero.
 En este caso, asignamos proporcionalmente los escaños al número de opciones realizando la función suelo de (nº de escaños/nº de opciones), y, en el caso de que falte algún escaño por asignar se le asigna a la opción que más votos tenga.
+
 Por último, si NO se hubiera cumplido la primera comprobación de todas (votos totales y nº de escaños es mayor que 0), se asigna la puntuación a 0.
   
  def imperialiYResiduo(self, numEscanos, options):
@@ -450,9 +463,13 @@ Se puede ver el número de votos de cada partido; para asignar los escaños, rea
 
 Este método llamado HuntingtonHill implementa la funcionalidad del método de cálculo de escaños Huntington-Hill.
 Primero, inicializamos la variable de tipo Integer votosTotales y mediante un bucle for recorremos todos los votos por cada partido y los vamos sumando a esa variable. Tras el bucle, tendremos el número de votos totales de la votación.  
+
 Tras esto, miramos si existen votos o escaños que asignar. En el caso de que existan algún voto y escaño a asignar, creamos una variable llamada límite. Esa variable se calcula con la división de número de votos entre el número de escaños a repartir. Si los escaños y/o votos son iguales a 0, directamente todas las opciones tendrán 0 escaños ya que esa votación no tiene ninguna validez ni utilidad. [1]
+
 Tras eso, es necesario crear variables rounding, lower y upper para el método Rounding Rule. Este método se usará en el caso de que en la primera iteración no se consiga repartir todos los escaños con los partidos que opten a ellos. [2]
+
 Creamos la variable numEscanosAsig que representa el número de escaños que ya han sido asignado a las opciones de la votación. La inicializamos a 0, donde se irá incrementando dentro del bucle while. Estaremos en el bucle while hasta que el número de escaños totales sea igual al número de escaños asignados. Dentro del bucle, se recorren todas opciones de voto y por cada una de ellas se mira si los votos de esa opción superan la variable límite, calculada anteriormente. Si no se supera, esa opción no puede optar a ningún escaño. En caso contrario, se crea una nueva variable llamada cuota que será el número de votos de esa opción entre el límite. Si esa variable cuota es un entero, los escaños de esa opción serán directamente esa cuota. En caso de que no sea un entero esa división, se crearán 2 variables: lQ (cuota baja) que será el valor suelo de la variable cuota y mediaG que será la media geométrica y se calcula mediante la raíz de la cuota baja multiplicado por esta misma más 1. Si la cuota es mayor que la media geométrica, los escaños de esa opción será la cuota baja más 1. En caso contrario, los escaños de esa opción será la cuota baja. Estos escaños se suman a la variable numEscanosAsig para incrementar el número de escaños asignados.[1]
+
 Si numEscanosAsig sigue sin coincidir con el numEscanos (número de escaños totales), se modifican las variables lower y upper creadas antes para el método Rounding Rule ajustando sus parámetros y poder conseguir en la siguiente iteración asignar todos los escaños. En el caso de que el número de escaños asignados sea inferior al número total de escaños, el límite se igualará a la variable lower. En caso contrario, se igualará a upper. [2]
 
  def HuntingtonHill(self,numEscanos,options): 
