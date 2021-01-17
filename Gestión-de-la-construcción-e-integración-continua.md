@@ -1,17 +1,16 @@
 La construcción e integración continua tiene el objetivo principal de comprobar el funcionamiento de nuestro aplicación desarrollada mediante la simulación en el entorno de Travis. Para la integración continua, usamos herramientas vistas en las prácticas de la asignaturas. Las herramientas usadas son las siguientes:
 
 * **GitHub**: principalmente para control de versiones de proyectos. La documentación de la herramienta se encuentra en el siguiente enlace: [https://docs.github.com/en/free-pro-team@latest/github](https://docs.github.com/en/free-pro-team@latest/github) 
-* **Travis**: herramienta de integración continua para comprobar el funcionamiento de la aplicación. La documentación de la herramienta se encuentra en el siguiente enlace: https://docs.travis-ci.com/ 
+* **Travis**: herramienta de integración continua para comprobar el funcionamiento de la aplicación. Debido a la expiración de los créditos gratuitos de nuestro plan en https://travis-ci.com/ , ha sido necesario migrar a una versión más antigua de Travis (https://travis-ci.org/) para renovar el plan gratuito y poder seguir trabajando con esta herramienta. La documentación de la herramienta se encuentra en el siguiente enlace: https://docs.travis-ci.com/ 
 * **Heroku**: herramienta de despliegue de aplicaciones PaaS gratuita. La documentación de la herramienta se encuentra en el siguiente enlace: https://devcenter.heroku.com/ 
 * **Codacy**: de gran utilidad para el índice de calidad del código, cobertura de pruebas en el código, etc. La documentación de la herramienta se encuentra en el siguiente enlace: https://docs.codacy.com/ 
 
 A continuación explicaremos con más detalle cómo funcionan estas herramientas y la utilidad que se les ha dado en nuestro proyecto. 
 
 
-
 ## TRAVIS
 
-Para la implementación y sincronización con Travis, hay que tener implementado y subido en GitHub una serie de archivos. Estos archivos indicarán a Travis los pasos a seguir para comprobar el funcionamiento de nuestro sistema del proyecto. Los pasos se almacenan en **.travis.yml**. Este archivo es el siguiente:
+Para la sincronización de nuestro repositorio de GitHub con Travis, es necesario que nuestro proyecto contenga bien configurados varios archivos. Estos archivos indicarán a Travis los pasos a seguir para comprobar el funcionamiento de nuestro sistema del proyecto. Los pasos se almacenan en **.travis.yml**. Este archivo es el siguiente:
 
 ![](https://i.postimg.cc/28LrFZBH/capturatest.jpg)
 
@@ -30,6 +29,7 @@ Al finalizar el despliegue, existen dos tipos de resultado, el correcto que se r
 
 Cada vez que se realiza una actualización a alguna rama en GitHub, Travis se lanza automáticamente, es decir, comienza una nueva construcción y ejecución de las pruebas automáticamente, mostrando y enviando un mensaje tanto en la interfaz de usuario como en el propio correo de los integrantes del proyecto sobre el resultado de la construcción. 
 
+Un ejemplo de construcción de una _Merge pull-request_ de nuestro repositorio en Travis la podemos examinar en el siguiente enlace: https://travis-ci.org/github/alemandor1/decide-single-guarrizas-postprocesado/builds/754872238, donde se observa en el Job Log el proceso de construcción y el estado en el que ha finalizado esa construcción, siendo en este caso una construcción aprobada. 
 
 ## GITHUB
 
