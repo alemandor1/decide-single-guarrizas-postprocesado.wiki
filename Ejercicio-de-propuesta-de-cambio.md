@@ -1,5 +1,5 @@
 El cambio que proponemos es el siguiente: 
-Crear un nuevo tipo de votación en el módulo de **postprocesado**, _HAGENBACH_, repartiendo el número de escaños usando la cuota de _Hagenbach-Bischoff (total de votos válidos / (número de escaños a repartir + 1))_. Esta cuota consiste en establecer un número de votos requeridos para obtener un escaño. Para cada opción se divide los votos de esta entre la cuota, asignando como número de escaños el suelo del resultado obtenido.
+Crear un nuevo tipo de votación en el módulo de **postprocesado**, _HAGENBACH_, repartiendo el número de escaños usando la cuota de **Hagenbach-Bischoff** _(total de votos válidos / (número de escaños a repartir + 1))_. Esta cuota consiste en establecer un número de votos requeridos para obtener un escaño. Para cada opción se divide los votos de esta entre la cuota, asignando como número de escaños el suelo del resultado obtenido.
 
 Pasos a seguir para realizar el cambio:
 
